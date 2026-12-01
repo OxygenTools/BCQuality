@@ -37,22 +37,22 @@ codeunit 2045790 "CMFRT GD POI Management"
     end;
 
     // 3. Event publishers — always last, in the order of the procedures that raise them.
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTGDActivatePOI(var POI: Record "CMFRT GD POI"; var IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTGDActivatePOI(var POI: Record "CMFRT GD POI")
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTGDDeactivatePOI(var POI: Record "CMFRT GD POI"; var IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTGDDeactivatePOI(var POI: Record "CMFRT GD POI")
     begin
     end;

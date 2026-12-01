@@ -23,7 +23,7 @@ Keep the manually bound flag only when another app must read the context. In tha
 
 To decide, ask one question: which app reads the answer? If only the own app reads it, use a parameter. If a dependent app reads it, use the bound flag.
 
-A subscriber on an event of the own app is also valid when the event is the extension point itself. An example is an `[IntegrationEvent]` that a dependent app or a test app is meant to subscribe to. The article does not apply to that case.
+A subscriber on an event of the own app is also valid when the event is the extension point itself. An example is an `[InternalEvent]` that the test app or an app in `internalsVisibleTo` is meant to subscribe to. Another example is a global `[IntegrationEvent]` for customer extensions. The article does not apply to that case.
 
 See sample: [`cmfrt-no-subscriber-on-own-event.good.al`](cmfrt-no-subscriber-on-own-event.good.al).
 

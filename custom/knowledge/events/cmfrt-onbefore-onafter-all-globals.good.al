@@ -18,12 +18,12 @@ codeunit 2045700 "CMFRT BA Item Price Impl"
         OnAfterCMFRTBAUpdateItemPrice(ItemNo, UnitPrice);
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTBAUpdateItemPrice(ItemNo: Code[20]; UnitPrice: Decimal; var Handled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTBAUpdateItemPrice(ItemNo: Code[20]; UnitPrice: Decimal)
     begin
     end;

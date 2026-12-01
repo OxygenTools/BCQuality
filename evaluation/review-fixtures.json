@@ -95,6 +95,7 @@
         "reset-ishandled-only-when-the-value-can-carry-over",
         "cmfrt-onbefore-do-onafter",
         "cmfrt-no-subscriber-on-own-event",
+        "cmfrt-new-events-internal-by-default",
         "changecompany-runs-triggers-in-the-calling-company",
         "database-trigger-setup-flags-may-only-be-set-to-true",
         "isolated-events-are-isolated-only-outside-a-write-transaction",
@@ -104,6 +105,9 @@
         "register-workflow-libraries-through-extension-points"
       ],
       "articleOverrides": {
+        "cmfrt-new-events-internal-by-default": {
+          "context": "The app.json of this app declares publisher Astena and a name that starts with CMFRT, so it is a CMFRT product app. This file is the complete change, and every event publisher in it is new in this change."
+        },
         "external-business-events-require-commit-for-notification": {
           "context": "Target Business Central 22, worldwide. The external system is subscribed to the delivery events."
         },

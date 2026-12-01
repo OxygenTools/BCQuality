@@ -40,12 +40,12 @@ codeunit 58752 "CMFRT CNTD License Check"
         IsInLicense := LicenseController.CheckIfInLicense(Feature);
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTCNTDIsInLicense(Feature: Enum "CMFRT LIF Feature"; var ObjectId: Text; var IsInLicense: Boolean; var Handled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTCNTDIsInLicense(Feature: Enum "CMFRT LIF Feature"; var ObjectId: Text; var IsInLicense: Boolean)
     begin
     end;
