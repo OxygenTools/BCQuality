@@ -1,0 +1,33 @@
+name: cmfrt-lint classification
+
+# Fork-only check: every custom/knowledge/**/cmfrt-*.md article must have one line in
+# custom/cmfrt-lint-classification.txt. The cmfrt-lint selftest in PlaybookConfig reads that file.
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "custom/**"
+      - ".github/scripts/check_cmfrt_lint_classification.py"
+      - ".github/workflows/cmfrt-lint-classification.yml"
+  push:
+    branches: [main]
+    paths:
+      - "custom/**"
+
+permissions:
+  contents: read
+
+jobs:
+  classify:
+    if: github.repository == 'OxygenTools/BCQuality'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Self-test the check
+        run: python3 .github/scripts/check_cmfrt_lint_classification.py --self-test
+
+      - name: Check the classification of every custom article
+        run: python3 .github/scripts/check_cmfrt_lint_classification.py --root .

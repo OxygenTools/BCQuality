@@ -1,0 +1,63 @@
+# cmfrt-lint classification of every custom/knowledge/**/cmfrt-*.md article: one line per article, <slug> <class>.
+# LINTED: cmfrt-lint.sh in PlaybookConfig checks it. COMPILER: the AL compiler reports it.
+# REVIEWER: it needs judgement, so astena-code-reviewer checks it.
+# A pull request that adds a custom article adds its line here. A LINTED article also needs a rule in
+# PlaybookConfig claudefiles/skills/cmfrt-lint/cmfrt-lint.sh. .github/scripts/check_cmfrt_lint_classification.py checks this file.
+cmfrt-al-file-name-pattern LINTED
+cmfrt-feature-folder-layout LINTED
+cmfrt-naming-prefix LINTED
+cmfrt-caption-prefix LINTED
+cmfrt-interface-int-impl-suffix LINTED
+cmfrt-case-requires-else LINTED
+cmfrt-use-confirmmanagement LINTED
+cmfrt-labels-local-scope LINTED
+cmfrt-codeunit-member-order LINTED
+cmfrt-three-permissionset-pattern LINTED
+cmfrt-standard-table-object-permissions LINTED
+cmfrt-object-id-ranges LINTED
+cmfrt-onbefore-do-onafter LINTED
+cmfrt-no-tryfunction LINTED
+cmfrt-no-dead-code LINTED
+cmfrt-commit-needs-reason LINTED
+cmfrt-test-procedure-header LINTED
+cmfrt-tooltip-explains-the-field LINTED
+cmfrt-caption-whole-words LINTED
+cmfrt-boolean-from-explicit-if LINTED
+cmfrt-object-name-30-char-limit COMPILER
+cmfrt-handler-attributes-never-prefixed COMPILER
+cmfrt-promptdialog-systemactions-area COMPILER
+cmfrt-buffer-table-api-pattern REVIEWER
+cmfrt-calls-from-base-table-only REVIEWER
+cmfrt-one-codeunit-one-function REVIEWER
+cmfrt-add-parameter-via-overload REVIEWER
+cmfrt-never-delete-always-obsolete REVIEWER
+cmfrt-onbefore-onafter-all-globals REVIEWER
+cmfrt-buffer-status-loop-shape REVIEWER
+cmfrt-codeunit-run-not-tryfunction REVIEWER
+cmfrt-initvalue-not-code-default REVIEWER
+cmfrt-interface-injection REVIEWER
+cmfrt-no-object-level-vars REVIEWER
+cmfrt-ondelete-cascades-to-children REVIEWER
+cmfrt-remediate-on-touch REVIEWER
+cmfrt-validate-not-assign REVIEWER
+cmfrt-license-feature-gate REVIEWER
+cmfrt-oauth2-no-local-credential-fields REVIEWER
+cmfrt-oauth2-setup-page-status-and-navigation REVIEWER
+cmfrt-oauth2-token-via-central-tokenmeth REVIEWER
+cmfrt-test-app-declare-library-dependencies REVIEWER
+cmfrt-maxstrlen-copystr REVIEWER
+cmfrt-test-suite-install-codeunit REVIEWER
+cmfrt-image-property-required REVIEWER
+cmfrt-no-hardcoded-business-values REVIEWER
+cmfrt-procedure-size REVIEWER
+cmfrt-boolean-positive-name REVIEWER
+cmfrt-page-teaching-tip-and-search-terms REVIEWER
+cmfrt-upgrade-tags-in-upgrade-codeunit REVIEWER
+cmfrt-declare-direct-dependencies REVIEWER
+cmfrt-no-subscriber-on-own-event REVIEWER
+cmfrt-setloadfields-on-every-read REVIEWER
+cmfrt-no-blob-column-in-api-query REVIEWER
+cmfrt-integration-nondebuggable-scope-and-api-log REVIEWER
+cmfrt-application-area-of-the-app REVIEWER
+cmfrt-new-events-internal-by-default REVIEWER
+cmfrt-unit-tests-not-ui-flow-tests REVIEWER
