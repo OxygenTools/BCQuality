@@ -11,7 +11,7 @@ codeunit 2045790 "CMFRT GD POI Management"
 
     // Publishers and the local body declared in the middle, next to their caller:
     // the next global procedure is now buried below them.
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTGDActivatePOI(var POI: Record "CMFRT GD POI"; var IsHandled: Boolean)
     begin
     end;
@@ -24,7 +24,7 @@ codeunit 2045790 "CMFRT GD POI Management"
         POI.Modify(true);
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTGDActivatePOI(var POI: Record "CMFRT GD POI")
     begin
     end;

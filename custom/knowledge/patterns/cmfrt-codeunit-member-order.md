@@ -16,7 +16,7 @@ Every CMFRT codeunit declares its members in one fixed order, top to bottom:
 1. Triggers (`OnRun`).
 2. Global procedures: every procedure without an access modifier, plus `internal` procedures. These make up the codeunit's API.
 3. `local` procedures, which include the `Do…` body of the OnBefore/Do/OnAfter triple and any event subscribers.
-4. Event publishers: every `[IntegrationEvent]` and `[BusinessEvent]` procedure, at the end of the codeunit.
+4. Event publishers: every `[InternalEvent]`, `[IntegrationEvent]` and `[BusinessEvent]` procedure, at the end of the codeunit.
 
 A reader opening the file sees the API first and the extension points last. That placement is what makes publishers easy to find by position, just as the `OnBefore<Name>`/`OnAfter<Name>` naming makes them easy to find by name. When a publisher is added in the middle of the codeunit, next to the procedure that raises it, that navigation no longer works. A codeunit edited that way many times ends up with its API, helpers and extension points interleaved.
 

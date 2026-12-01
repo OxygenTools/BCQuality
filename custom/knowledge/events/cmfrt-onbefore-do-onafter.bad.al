@@ -24,12 +24,12 @@ codeunit 55043 "CMFRT AQ FS ProForma Meth"
         OnAfterCMFRTAQFSResolveItemToGLAcc(SalesLine);
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTAQFSResolveItemToGLAcc(var SalesLine: Record "Sales Line"; var IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTAQFSResolveItemToGLAcc(var SalesLine: Record "Sales Line")
     begin
     end;

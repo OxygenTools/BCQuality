@@ -30,7 +30,7 @@ table 2045095 "CMFRT BA Item"
         SyncImpl.CMFRTBASyncPostedSalesDoc(Rec);
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTBASyncPostedSalesDoc(SalesDocNo: Code[20]; var Handled: Boolean)
     begin
     end;
@@ -94,12 +94,12 @@ codeunit 2045731 "CMFRT ST ShowServOrdersMeth"
             until PurchaseLine.Next() = 0;
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTSTShowServiceOrders(var PurchaseHeader: Record "Purchase Header"; var IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTSTShowServiceOrders(var PurchaseHeader: Record "Purchase Header")
     begin
     end;
@@ -139,12 +139,12 @@ codeunit 55051 "CMFRT WDS QuoteLay SubscribersImpl"
         SalesLine.ModifyAll("Qty. to Ship", 0);
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTWDSOnAfterPostSalesDoc(var SalesHeader: Record "Sales Header"; var IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTWDSOnAfterPostSalesDoc(var SalesHeader: Record "Sales Header")
     begin
     end;

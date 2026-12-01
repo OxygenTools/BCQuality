@@ -24,6 +24,7 @@ table 2045090 "CMFRT MS Measure State"
     end;
 
     // Step 4: OnBefore event with Handled pattern.
+    // Global: customer extensions inject their own CalcTotals implementation here
     [IntegrationEvent(false, false)]
     local procedure OnBeforeDefaultImplCalcTotals(var Ms: Record "CMFRT MS Measure State"; var Handled: Boolean)
     begin

@@ -98,22 +98,22 @@ codeunit 55030 "CMFRT AQ Setup Init"
         OnAfterCMFRTAQEnsureSetupExistsInsert(AQSetup);
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTAQEnsureSetupExists(var IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTAQEnsureSetupExists(IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnBeforeCMFRTAQEnsureSetupExistsInsert(var AQSetup: Record "CMFRT AQ Setup"; var IsHandled: Boolean)
     begin
     end;
 
-    [IntegrationEvent(false, false)]
+    [InternalEvent(false)]
     local procedure OnAfterCMFRTAQEnsureSetupExistsInsert(var AQSetup: Record "CMFRT AQ Setup")
     begin
     end;

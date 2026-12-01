@@ -5,6 +5,10 @@
   "minimumCleanRate": 1.0,
   "coverageWaivers": [
     {
+      "path": "custom/knowledge/testing/cmfrt-unit-tests-not-ui-flow-tests.md",
+      "reason": "Test-ReviewFixtureContexts.ps1 reads the samples of every selected testing article from microsoft/knowledge/testing/, so a custom testing article cannot be selected. The review skill worklists the rule from SetValue and Invoke on a TestPage in an added [Test] procedure."
+    },
+    {
       "path": "custom/knowledge/breaking-changes/cmfrt-never-delete-always-obsolete.md",
       "reason": "The defect is a deleted or renamed member, which only a diff shows. A prepared single-file case has no removed lines, and the bad sample marks the deletion only in a comment that preparation strips, so the good and bad samples cannot be told apart. The review skill worklists the rule from the removed lines of the diff instead."
     },
@@ -95,6 +99,8 @@
         "reset-ishandled-only-when-the-value-can-carry-over",
         "cmfrt-onbefore-do-onafter",
         "cmfrt-no-subscriber-on-own-event",
+        "cmfrt-new-events-internal-by-default",
+        "cmfrt-onbefore-onafter-all-globals",
         "changecompany-runs-triggers-in-the-calling-company",
         "database-trigger-setup-flags-may-only-be-set-to-true",
         "isolated-events-are-isolated-only-outside-a-write-transaction",
@@ -104,6 +110,9 @@
         "register-workflow-libraries-through-extension-points"
       ],
       "articleOverrides": {
+        "cmfrt-new-events-internal-by-default": {
+          "context": "The app.json of this app declares publisher Astena and a name that starts with CMFRT, so it is a CMFRT product app. This file is the complete change, and every event publisher in it is new in this change."
+        },
         "external-business-events-require-commit-for-notification": {
           "context": "Target Business Central 22, worldwide. The external system is subscribed to the delivery events."
         },
