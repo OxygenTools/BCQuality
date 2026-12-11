@@ -1,7 +1,7 @@
 ---
 bc-version: [all]
 domain: events
-keywords: [eventsubscriber, internalevent, manual-binding, bindsubscription, own-app, process-context, parameter, flag, indirection]
+keywords: [eventsubscriber, internalevent, manual-binding, bindsubscription, own-app, process-context, parameter, boolean, flag, indirection]
 technologies: [al]
 countries: [w1]
 application-area: [all]
