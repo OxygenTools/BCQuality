@@ -61,3 +61,7 @@ cmfrt-integration-nondebuggable-scope-and-api-log REVIEWER
 cmfrt-application-area-of-the-app REVIEWER
 cmfrt-new-events-internal-by-default REVIEWER
 cmfrt-unit-tests-not-ui-flow-tests REVIEWER
+cmfrt-quantity-math-in-base-units REVIEWER
+cmfrt-no-onprem-target REVIEWER
+cmfrt-page-extension-addlast REVIEWER
+cmfrt-rename-via-rename-triggers REVIEWER

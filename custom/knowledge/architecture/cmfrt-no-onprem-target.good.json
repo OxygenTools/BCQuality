@@ -1,0 +1,33 @@
+{
+  "id": "a148ff87-803d-4ad0-ad74-8179ee9f36eb",
+  "name": "CMFRT Climapulse Test",
+  "publisher": "Astena",
+  "version": "1.0.0.0",
+  "dependencies": [
+    {
+      "id": "dd0be2ea-f733-4d65-bb34-a28f4624fb14",
+      "publisher": "Microsoft",
+      "name": "Library Assert",
+      "version": "18.0.0.0"
+    },
+    {
+      "id": "8e48d8ce-1962-4afc-bf6a-1dbd28542168",
+      "publisher": "Astena",
+      "name": "CMFRT Climapulse",
+      "version": "1.0.0.0"
+    }
+  ],
+  "application": "19.0.0.0",
+  "platform": "19.0.0.0",
+  "idRanges": [
+    {
+      "from": 80000,
+      "to": 89000
+    }
+  ],
+  "runtime": "12.0",
+  "features": [
+    "TranslationFile"
+  ],
+  "target": "Cloud"
+}
